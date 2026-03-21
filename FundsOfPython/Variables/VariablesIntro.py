@@ -9,3 +9,7 @@ print(x)
 print(first_var,x)
 print(x+y)
 print(first_var+last_var)
+
+
+if(x==91):
+       print("x is 91")
